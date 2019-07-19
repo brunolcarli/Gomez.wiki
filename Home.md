@@ -16,7 +16,7 @@ BOT docs and guides
     - `to-do`
 
 * **Referências de comandos**:
-    - [roll]()
+    - [roll](https://github.com/brunolcarli/Gomez/wiki/roll)
     - [block_lawton]()
     - [quote]()
     - [random_quote]()
