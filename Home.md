@@ -13,8 +13,7 @@ BOT docs and guides
 [Gomez](https://en.wikipedia.org/wiki/Gomez_Addams) é um telegram bot utilizado na interação e recreação do nosso grupo particular no telegram.
 
 * **Arquitetura**:
-    - `to-do`
-
+    - [Arquitetura da aplicação](https://github.com/brunolcarli/Gomez/wiki/Arquitetura-da-aplica%C3%A7%C3%A3o)
 * **Referências de comandos**:
     - [roll](https://github.com/brunolcarli/Gomez/wiki/roll)
     - [block_lawton](https://github.com/brunolcarli/Gomez/wiki/blocl-%7C-unblock-_lawton)
