@@ -19,7 +19,7 @@ BOT docs and guides
     - [roll](https://github.com/brunolcarli/Gomez/wiki/roll)
     - [block_lawton](https://github.com/brunolcarli/Gomez/wiki/blocl-%7C-unblock-_lawton)
     - [quote](https://github.com/brunolcarli/Gomez/wiki/quote)
-    - [random_quote]()
+    - [random_quote](https://github.com/brunolcarli/Gomez/wiki/random_quote)
     - [frase_do_lawton]()
 
 ## Wiki Changelog
