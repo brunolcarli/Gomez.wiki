@@ -17,7 +17,7 @@ BOT docs and guides
 
 * **Referências de comandos**:
     - [roll](https://github.com/brunolcarli/Gomez/wiki/roll)
-    - [block_lawton]()
+    - [block_lawton](https://github.com/brunolcarli/Gomez/wiki/blocl-%7C-unblock-_lawton)
     - [quote]()
     - [random_quote]()
     - [frase_do_lawton]()
