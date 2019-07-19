@@ -20,6 +20,9 @@ BOT docs and guides
     - [quote](https://github.com/brunolcarli/Gomez/wiki/quote)
     - [random_quote](https://github.com/brunolcarli/Gomez/wiki/random_quote)
     - [frase_do_lawton](https://github.com/brunolcarli/Gomez/wiki/frase_do_lawton)
+*  **APIs externas**:
+    - [Lisa API](https://github.com/brunolcarli/lisa)
+
 
 ## Wiki Changelog
 
