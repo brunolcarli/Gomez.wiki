@@ -14,4 +14,4 @@ Roses are gay, violets are gayer, forget this poem and listen to Slayer!
 
 ## Exemplo para leigos
 
-![](https://imgur.com/a/M2LWo2N)
+![](https://i.imgur.com/CV4v628.png)
